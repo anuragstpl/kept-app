@@ -52,7 +52,7 @@
              see src/ads.ts. Replaced with Kept's own ID when its AdMob app is made. -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-8720815874378650~7666836947" />
 
         <provider
           android:name="androidx.core.content.FileProvider"
