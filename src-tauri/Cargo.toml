@@ -1,0 +1,47 @@
+[package]
+name = "kept"
+version = "0.1.0"
+description = "Kept: private period tracker"
+authors = ["Anurag"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+# The `_lib` suffix keeps the lib name distinct from the bin name (a Windows quirk).
+name = "kept_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+tauri-plugin-notification = "2"
+tauri = { version = "2", features = ["protocol-asset"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+kept-core = { path = "../crates/kept-core" }
+tauri-plugin-mobilekit = { path = "../plugins/mobilekit" }
+log = "0.4"
+
+[target.'cfg(any(target_os = "android", target_os = "ios"))'.dependencies]
+tauri-plugin-biometric = "2"
+
+# Test (debug) builds: optimised and without debug info, so the APK stays small.
+[profile.dev]
+debug = false
+strip = "debuginfo"
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev.package.kept-core]
+opt-level = 3
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
