@@ -1,0 +1,23 @@
+"{\"banner\":\"64px\",\"top\":\"48.761906px\",\"title\":\"Your cycle, kept on your phone\"}"
+"date 2026-12-14"
+"12 CYCLE DAY 12 Period in about 17 days | Next period: 8\u201314 Jan most likely 11 Jan Based on what you told Kept. It learns from your own cycles as you log them."
+"Fri 25 Dec\n\nToday\n\nPeriod flow\nNone\nSpotting\nLight\nMedium\nHeavy\nSymptoms\nCramps\n"
+"Period Symptoms 2 Mood Calm Note"
+"December 2026 | Tue 15 Dec \u00b7 day 2 Edit Medium flow"
+"8 expected days next month"
+"\u2013 days average cycle \u2013 shortest\u2013longest 5 days average period Your cycle lengths appear here once you've logged the start of two periods. Until then Kept uses t"
+"App lock PIN Discreet icon Plain calendar icon named \"Days\" "
+"locked: Enter your PIN\n1\n2\n3\n4\n5\n6\n7\n8\n9\n\u232b\n0\n\u2713"
+"wrong pin says: That PIN isn't right | after right pin: unlocked"
+"Icon changed to a plain calendar. It may take a moment to show."
+launchers:  ec93841 com.anuragstpl.kept/.DaysLauncher filter e16f1e6; b5d4327 com.anuragstpl.kept/.KeptLauncher filter 855a9d4; com.anuragstpl.kept.KeptLauncher; com.anuragstpl.kept.DaysLauncher;
+      name=com.anuragstpl.kept.DaysLauncher
+      packageName=com.anuragstpl.kept
+      labelRes=0x7f100044 nonLocalizedLabel=null icon=0x7f0e0000 banner=0x0
+--
+"Kept's own icon is back"
+"Remind me 2 days before The notification just says \"Kept\""
+alarms for kept: 8
+"share sheet"
+"opened locked"
+"erased, back to welcome"
