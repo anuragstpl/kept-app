@@ -1168,3 +1168,18 @@ textarea.note:focus,
   margin: 18px -20px calc(-20px - var(--bottom) - var(--banner));
   padding: 12px 20px calc(20px + var(--bottom) + var(--banner));
 }
+
+/* iOS gives date fields a minimum width of their own: keep them inside the screen */
+.field input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  text-align: left;
+}
+
+.field input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+}
