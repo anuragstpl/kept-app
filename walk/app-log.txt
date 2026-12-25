@@ -1,0 +1,600 @@
+2026-12-25 15:06:54.592 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4120 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.592 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4180 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.592 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4210 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.593 Df Kept[19437:e47a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x1307c8420>
+2026-12-25 15:06:54.593 Df Kept[19437:e47a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 15:06:54.593 Df Kept[19437:e47a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 15:06:54.593 Df Kept[19437:e47a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x1306d2580>
+2026-12-25 15:06:54.594 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.594 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.595 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.595 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.595 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.595 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.596 Df Kept[19437:e47a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x1306d2580>
+2026-12-25 15:06:54.596 Df Kept[19437:e47a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x13387be80>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 610 (elapsed = 0).
+2026-12-25 15:06:54.596 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 15:06:54.597 Df Kept[19437:e4a4] [com.apple.Accessibility:AXCommon] WebContent[19446] Read Per-App on Init: Smart invert = (null)
+2026-12-25 15:06:54.598 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4120 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.598 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4180 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.598 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4210 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.598 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 15:06:54.607 E  Kept[19437:e4f2] [com.apple.locationd.Core:Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSURL=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed%20Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSUnderlyingError=0x13076aa90 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}}
+2026-12-25 15:06:54.608 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=76] WebResourceLoader::didReceiveResponse: (httpStatusCode=400)
+2026-12-25 15:06:54.608 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=76] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 15:06:54.608 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=76 SubResourceLoader::didFinishLoading
+2026-12-25 15:06:54.608 A  Kept[19437:e4f2] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 15:06:54.609 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 6: enabling TLS
+2026-12-25 15:06:54.610 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSwapping] 0x10e0bc4d0 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled because process swap on navigation is disabled
+2026-12-25 15:06:54.610 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19445] 0x106ddc008 - [webPageID=37] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.613 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 6: starting, TC(0x0)
+2026-12-25 15:06:54.614 Df Kept[19437:e4b5] [com.apple.network:connection] [C6 DA32A5DD-8781-40C7-A940-6FC674B080F9 Hostname#8050d186:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{8FC65F97-2EE7-4608-9947-FF9AC39BB5E8}{(null)}{Y}{2}{0x0} (private), proc: 3AF9670D-79F3-3649-AECB-B4AF0E6B5C5B, delegated upid: 0] start
+2026-12-25 15:06:54.615 Df Kept[19437:e4b5] [com.apple.network:connection] [C6 Hostname#8050d186:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 15:06:54.615 Df Kept[19437:e4b5] [com.apple.network:connection] [C6 Hostname#8050d186:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.001s, uuid: 3F9490F7-07BF-4C63-B8BF-4774DBC52996
+2026-12-25 15:06:54.615 Df Kept[19437:e4b5] [com.apple.network:connection] [C6 Hostname#8050d186:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.001s
+2026-12-25 15:06:54.615 Df Kept[19437:e4b5] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state preparing
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x1307a9688 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x130621408 - WebProcessPool::createWebPage: Not delaying WebProcess launch
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x10e0d9200 - [PID=0] WebProcessProxy::constructor:
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Bundle/Application/1FBFC2B5-1445-4DD8-9764-65D33CD3E6AA/Kept.app'
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Data/Application/3FDA4DB2-34AC-4B18-8163-67460B4BF9FD/Library/WebKit/com.anuragstpl.kept/WebsiteData/MediaKeys/v1'
+2026-12-25 15:06:54.617 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f43c0 - [PID=0, throttler=0x10e0d9290] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-25 15:06:54.618 Df Kept[19437:e47b] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: C61C90F6-ECBC-4881-809C-7E02862C82BC])
+2026-12-25 15:06:54.618 Df Kept[19437:e46c] [com.apple.WebKit:Loading] 0x10338ea18 - [pageProxyID=1175, webPageID=1176, PID=0] WebPageProxy::constructor, site isolation enabled 0
+2026-12-25 15:06:54.618 Df Kept[19437:e46c] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::PlaybackSessionManagerProxy(2454480505)
+2026-12-25 15:06:54.618 Df Kept[19437:e46c] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::VideoPresentationManagerProxy(2454480505)
+2026-12-25 15:06:54.618 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x10e0d9200 - [PID=0] WebProcessProxy::addExistingWebPage: webPage=0x10338ea18, pageProxyID=1175, webPageID=1176
+2026-12-25 15:06:54.618 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSwapping] 0x10e0bc4d0 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled by client
+2026-12-25 15:06:54.618 Df Kept[19437:e46c] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x1032acc00> for process with PID=19441
+2026-12-25 15:06:54.620 Df Kept[19437:e4b5] [com.apple.network:connection] [C6 Hostname#8050d186:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.006s
+2026-12-25 15:06:54.622 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1 Hostname#8050d186:443 initial path ((null))] event: path:start @0.008s
+2026-12-25 15:06:54.622 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1 Hostname#8050d186:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.008s, uuid: 3F9490F7-07BF-4C63-B8BF-4774DBC52996
+2026-12-25 15:06:54.622 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1 Hostname#8050d186:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.008s
+2026-12-25 15:06:54.623 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1 Hostname#8050d186:443 initial path ((null))] event: path:start @0.009s
+2026-12-25 15:06:54.624 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1 Hostname#8050d186:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.009s, uuid: A15CFE4B-C621-474A-BF63-6F7665E8041D
+2026-12-25 15:06:54.624 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.010s
+2026-12-25 15:06:54.641 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> setting up Connection 6
+2026-12-25 15:06:54.643 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#28471549:443
+2026-12-25 15:06:54.643 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#c4540256:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#64b6f1d1:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#ea22179f:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#a9d6ba85:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#650e5d1d:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#9b387a28:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#7e7b063b:443
+2026-12-25 15:06:54.644 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1 Hostname#8050d186:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.030s
+2026-12-25 15:06:54.645 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1.1 IPv4#28471549:443 initial path ((null))] event: path:start @0.031s
+2026-12-25 15:06:54.645 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1.1 IPv4#28471549:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.031s, uuid: 71A6B115-4213-4DC9-B432-B0E247146E6B
+2026-12-25 15:06:54.646 Df Kept[19437:e4b5] [com.apple.network:quic] quic_conn_initialize_inner [C6.1.1.1:2] [-a1b944da5c71bae9] created QUIC connection (spin bit enabled)
+2026-12-25 15:06:54.646 Df Kept[19437:e4b5] [com.apple.network:connection] [C6.1.1.1 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.032s
+2026-12-25 15:06:54.651 Df Kept[19437:e4b5] [com.apple.network:quic] quic_crypto_new_flow [C6.1.1.1:2] [-a1b944da5c71bae9] TLS stream is: [C7]
+2026-12-25 15:06:54.651 Df Kept[19437:e4b5] [com.apple.network:connection] [C7 9F6DDD13-C5B4-4A2B-A500-2AA55CA6942F IPv4#28471549:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{8FC65F97-2EE7-4608-9947-FF9AC39BB5E8}{(null)}{Y}{2}{0x0} (private), proc: 3AF9670D-79F3-3649-AECB-B4AF0E6B5C5B, delegated upid: 0] start
+2026-12-25 15:06:54.651 Df Kept[19437:e4b5] [com.apple.network:connection] [C7 IPv4#28471549:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 15:06:54.652 Df Kept[19437:e4b5] [com.apple.network:connection] [C7 IPv4#28471549:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 71A6B115-4213-4DC9-B432-B0E247146E6B
+2026-12-25 15:06:54.655 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4600 - [PID=19445, throttler=0x10e0d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.655 Df Kept[19437:e46c] [com.apple.WebKit:ViewState] 0x1032d9000 - WKApplicationStateTrackingView: View with page [0x10338e318, pageProxyID=51] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 15:06:54.655 Df Kept[19437:e46c] [com.apple.WebKit:ViewState] 0x130455800 (pageProxyID=51) -[WKWebView _endLiveResize]
+2026-12-25 15:06:54.657 Df Kept[19437:e4b5] [com.apple.network:connection] [C7 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.006s
+2026-12-25 15:06:54.657 Df Kept[19437:e4b5] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state preparing
+2026-12-25 15:06:54.657 Df Kept[19437:e4b5] [com.apple.network:connection] nw_flow_connected [C7 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 15:06:54.657 Df Kept[19437:e4b5] [com.apple.network:connection] [C7 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.006s
+2026-12-25 15:06:54.671 Df Kept[19437:e46c] [com.apple.WebKit:ViewState] 0x10e0cc220 - ApplicationStateTracker: add observers for scene
+2026-12-25 15:06:54.671 Df Kept[19437:e46c] [com.apple.WebKit:ViewState] 0x1032d9000 - WKApplicationStateTrackingView: View with page [0x10338e318, pageProxyID=51] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 15:06:54.672 Df Kept[19437:e46c] [com.apple.WebKit:ViewState] 0x130455800 (pageProxyID=51) -[WKWebView _endLiveResize]
+2026-12-25 15:06:54.672 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x1338c69d0>
+2026-12-25 15:06:54.672 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x1306d2580>
+2026-12-25 15:06:54.673 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x1306d2580>
+2026-12-25 15:06:54.673 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x13044fec0>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 610 (elapsed = 0).
+2026-12-25 15:06:54.674 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f44e0 - [PID=19445, throttler=0x10e0d8710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.674 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4540 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.674 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f45a0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.674 Df Kept[19437:e48a] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 15:06:54.674 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4660 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.675 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f46c0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.675 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4720 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.675 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4780 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.676 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C7:1][0x1307f0060] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 15:06:54.676 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C7:1][0x1307f0060] Client handshake started
+2026-12-25 15:06:54.677 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS client enter_early_data
+2026-12-25 15:06:54.677 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS client read_server_hello
+2026-12-25 15:06:54.681 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19445] 0x106ddc008 - [webPageID=37] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.684 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=100] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:06:54.684 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=100 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:06:54.684 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=100] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 15:06:54.684 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=100] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 15:06:54.686 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=100] WebResourceLoader::WebResourceLoader
+2026-12-25 15:06:54.687 Df Kept[19437:e4b5] [com.apple.network:connection] nw_socket_handle_socket_event [C6.1.1.1:2] Socket received CONNECTED event
+2026-12-25 15:06:54.689 Df Kept[19437:e47a] [com.apple.network:path] nw_path_libinfo_path_check [AEC8E0EA-0573-4259-9D0A-A5F0054C7017 Hostname#adb00b3d:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 15:06:54.690 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f47e0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.690 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4840 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.692 Df Kept[19437:e46c] [com.apple.WebKit:ViewState] 0x10338e318 - [pageProxyID=51, webPageID=52, PID=19446] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 15:06:54.692 Df Kept[19437:e46c] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 15:06:54.695 Df Kept[19437:e46c] [com.apple.WebKit:Loading] 0x10338e318 - [pageProxyID=51, webPageID=52, PID=19446] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.108 firstMeaningfulPaint=0.135 domContentLoaded=0.108 loadEvent=0.152 subresourcesFinished=0.152
+2026-12-25 15:06:54.703 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.704 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.706 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4540 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.707 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.707 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 15:06:54.707 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 15:06:54.707 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.708 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 15:06:54.708 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 15:06:54.708 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f45a0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.709 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.711 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.712 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.712 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.712 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4660 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.713 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f46c0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.713 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4720 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.713 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4780 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.713 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f47e0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.714 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.714 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 15:06:54.714 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 15:06:54.715 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C7:1][0x1307f0060] Performing external trust evaluation
+2026-12-25 15:06:54.715 A  Kept[19437:e4b5] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.715 A  Kept[19437:e4b5] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.715 A  Kept[19437:e4b5] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.715 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C7:1][0x1307f0060] Asyncing for external verify block
+2026-12-25 15:06:54.715 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 15:06:54.716 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4840 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.717 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 8: enabling TLS
+2026-12-25 15:06:54.717 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 8: starting, TC(0x0)
+2026-12-25 15:06:54.717 Df Kept[19437:e4b5] [com.apple.network:connection] [C8 707C2046-CBD9-416B-9AC1-63E83781248E Hostname#aff5b4e3:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{8FC65F97-2EE7-4608-9947-FF9AC39BB5E8}{(null)}{Y}{2}{0x0} (private), proc: 3AF9670D-79F3-3649-AECB-B4AF0E6B5C5B, delegated upid: 0] start
+2026-12-25 15:06:54.717 Df Kept[19437:e4b5] [com.apple.network:connection] [C8 Hostname#aff5b4e3:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 15:06:54.717 Df Kept[19437:e4b5] [com.apple.network:connection] [C8 Hostname#aff5b4e3:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: BDA6C65A-1A6C-4BA7-AA81-ADB42E258784
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8 Hostname#aff5b4e3:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C8] reporting state preparing
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8 Hostname#aff5b4e3:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.001s
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1 Hostname#aff5b4e3:443 initial path ((null))] event: path:start @0.001s
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1 Hostname#aff5b4e3:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.001s, uuid: BDA6C65A-1A6C-4BA7-AA81-ADB42E258784
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1 Hostname#aff5b4e3:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.001s
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1 Hostname#aff5b4e3:443 initial path ((null))] event: path:start @0.001s
+2026-12-25 15:06:54.718 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1 Hostname#aff5b4e3:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.001s, uuid: 9FF98102-B5F2-4F43-BF7A-C2DA5C027B2F
+2026-12-25 15:06:54.719 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1 Hostname#aff5b4e3:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.001s
+2026-12-25 15:06:54.719 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> setting up Connection 8
+2026-12-25 15:06:54.719 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] Connection 6: asked to evaluate TLS Trust
+2026-12-25 15:06:54.719 Df Kept[19437:e4b5] [com.apple.network:connection] nw_endpoint_resolver_update [C8.1.1 Hostname#aff5b4e3:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#e4b881d5:443
+2026-12-25 15:06:54.719 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1 Hostname#aff5b4e3:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.002s
+2026-12-25 15:06:54.720 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1.1 IPv4#e4b881d5:443 initial path ((null))] event: path:start @0.002s
+2026-12-25 15:06:54.720 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1.1 IPv4#e4b881d5:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.002s, uuid: 3ABBEB1C-9AB7-44D9-8723-7B2050A589E1
+2026-12-25 15:06:54.720 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> auth completion disp=1 cred=0x0
+2026-12-25 15:06:54.720 Df Kept[19437:e4b5] [com.apple.network:quic] quic_conn_initialize_inner [C8.1.1.1:2] [-7a1c5c385ee66f52] created QUIC connection (spin bit enabled)
+2026-12-25 15:06:54.720 Df Kept[19437:e4b5] [com.apple.network:connection] [C8.1.1.1 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.003s
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:quic] quic_crypto_new_flow [C8.1.1.1:2] [-7a1c5c385ee66f52] TLS stream is: [C9]
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] [C9 86876BDB-7238-49C7-9932-710FF26956BA IPv4#e4b881d5:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{8FC65F97-2EE7-4608-9947-FF9AC39BB5E8}{(null)}{Y}{2}{0x0} (private), proc: 3AF9670D-79F3-3649-AECB-B4AF0E6B5C5B, delegated upid: 0] start
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] [C9 IPv4#e4b881d5:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] [C9 IPv4#e4b881d5:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 3ABBEB1C-9AB7-44D9-8723-7B2050A589E1
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] [C9 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C9] reporting state preparing
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] nw_flow_connected [C9 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] [C9 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.000s
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C9:1][0x1307f1460] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C9:1][0x1307f1460] Client handshake started
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS client enter_early_data
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS client read_server_hello
+2026-12-25 15:06:54.721 Df Kept[19437:e4b5] [com.apple.network:connection] nw_socket_handle_socket_event [C8.1.1.1:2] Socket received CONNECTED event
+2026-12-25 15:06:54.722 Df Kept[19437:e4b5] [com.apple.securityd:trust] (Trust 0x1338eca80) No pending evals, starting
+2026-12-25 15:06:54.722 A  Kept[19437:e4b5] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 15:06:54.722 Df Kept[19437:e4b5] [com.apple.xpc:connection] [0x1306d48c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 15:06:54.722 Df Kept[19437:e4b5] [com.apple.securityd:trust] (Trust 0x1338eca80) Completed async eval kickoff
+2026-12-25 15:06:54.724 Df Kept[19437:e47a] [com.apple.securityd:trust] (Trust 0x1338eca80) trustd returned 4
+2026-12-25 15:06:54.724 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 15:06:54.724 Df Kept[19437:e47a] [com.apple.securityd:trust] (Trust 0x1338ec600) No pending evals, starting
+2026-12-25 15:06:54.724 A  Kept[19437:e47a] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 15:06:54.724 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c52c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 15:06:54.724 Df Kept[19437:e47a] [com.apple.securityd:trust] (Trust 0x1338ec600) Completed async eval kickoff
+2026-12-25 15:06:54.724 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1306d48c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:06:54.730 Df Kept[19437:e47a] [com.apple.securityd:trust] (Trust 0x1338ec600) trustd returned 4
+2026-12-25 15:06:54.730 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Connection 6: TLS Trust result 0
+2026-12-25 15:06:54.730 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C7:1][0x1307f0060] Returning from external verify block with result: true
+2026-12-25 15:06:54.731 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C7:1][0x1307f0060] Certificate verification result: OK
+2026-12-25 15:06:54.731 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 15:06:54.731 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 15:06:54.731 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 15:06:54.731 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 15:06:54.732 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 15:06:54.734 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.734 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.734 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.734 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.734 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.734 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.734 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS 1.3 client done
+2026-12-25 15:06:54.736 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS client finish_client_handshake
+2026-12-25 15:06:54.736 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1307f0060] Client handshake state: TLS client done
+2026-12-25 15:06:54.736 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C7:1][0x1307f0060] Client handshake done
+2026-12-25 15:06:54.736 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.736 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.736 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.737 Df Kept[19437:e47a] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C7:1][0x1307f0060] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(60ms) flight_time(31ms) rtt(31ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 15:06:54.737 Df Kept[19437:e47a] [com.apple.network:connection] nw_flow_connected [C7 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 15:06:54.737 Df Kept[19437:e47a] [com.apple.network:connection] [C7 IPv4#28471549:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.086s
+2026-12-25 15:06:54.737 Df Kept[19437:e47a] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state ready
+2026-12-25 15:06:54.737 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c52c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:06:54.740 Df Kept[19437:e47a] [com.apple.network:quic] quic_pmtud_restart [C6.1.1.1:2] [-e1b944da5c71bae9] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 15:06:54.741 Df Kept[19437:e47a] [com.apple.network:quic] quic_crypto_tls_ready_inner [C6.1.1.1:2] [-e1b944da5c71bae9] QUIC connection established in 90.684 ms, RTT 13.367 ms
+2026-12-25 15:06:54.741 Df Kept[19437:e47a] [com.apple.network:connection] nw_flow_connected [C6.1.1.1 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 15:06:54.741 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1.1.1 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.127s
+2026-12-25 15:06:54.741 Df Kept[19437:e47a] [com.apple.network:connection] nw_flow_connected [C6.1.1.1 IPv4#28471549:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-291850542)
+2026-12-25 15:06:54.742 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1.1.1 IPv4#28471549:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.128s
+2026-12-25 15:06:54.745 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1.1 Hostname#8050d186:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.130s
+2026-12-25 15:06:54.745 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1 Hostname#8050d186:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.131s
+2026-12-25 15:06:54.746 Df Kept[19437:e47a] [com.apple.network:connection] nw_flow_connected [C6 IPv4#28471549:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 15:06:54.746 Df Kept[19437:e47a] [com.apple.network:connection] [C6 IPv4#28471549:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.132s
+2026-12-25 15:06:54.746 Df Kept[19437:e47a] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state ready
+2026-12-25 15:06:54.747 E  Kept[19437:e47a] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x130425200:socket
+2026-12-25 15:06:54.747 Df Kept[19437:e47a] [com.apple.network:quic] quic_migration_path_event_block_invoke [C6.1.1.1:2] [-e1b944da5c71bae9] path 9a7b88bc7c90395d over en0 received event established
+2026-12-25 15:06:54.747 Df Kept[19437:e47a] [com.apple.network:quic] quic_migration_evaluate_primary [C6.1.1.1:2] [-e1b944da5c71bae9] promoted path 0x133828e00 over en0 to primary
+2026-12-25 15:06:54.748 Df Kept[19437:e47a] [com.apple.network:] nw_protocol_instance_report_ready [C6.1.1.1:2] Calling notify with interface en0 for flow_registration 5C25D23B-AFC8-4A86-99B3-C00D3BEC277B
+2026-12-25 15:06:54.748 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1.1.1 IPv4#28471549:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.134s, uuid: 71A6B115-4213-4DC9-B432-B0E247146E6B
+2026-12-25 15:06:54.748 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1.1 Hostname#8050d186:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.134s, uuid: A15CFE4B-C621-474A-BF63-6F7665E8041D
+2026-12-25 15:06:54.748 Df Kept[19437:e47a] [com.apple.network:connection] [C6.1 Hostname#8050d186:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.134s, uuid: 3F9490F7-07BF-4C63-B8BF-4774DBC52996
+2026-12-25 15:06:54.748 Df Kept[19437:e47a] [com.apple.network:connection] [C6 IPv4#28471549:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.134s, uuid: 3F9490F7-07BF-4C63-B8BF-4774DBC52996
+2026-12-25 15:06:54.748 Df Kept[19437:e47a] [com.apple.network:quic] quic_stream_create_inbound [C6.1.1.1:2] [-e1b944da5c71bae9] creating inbound stream 3
+2026-12-25 15:06:54.749 Df Kept[19437:e47a] [com.apple.network:quic] quic_migration_evaluate [C6.1.1.1:2] [-e1b944da5c71bae9] evaluating path migration
+2026-12-25 15:06:54.749 Df Kept[19437:e47a] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C6.1.1.1:2] [-e1b944da5c71bae9] path 9a7b88bc7c90395d state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 15:06:54.749 Df Kept[19437:e47a] [com.apple.network:quic] quic_migration_evaluate [C6.1.1.1:2] [-e1b944da5c71bae9] current path is usable, no strong fallback or we are probing
+2026-12-25 15:06:54.749 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.749 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.749 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.749 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C7:1][0x1307f0060] Asyncing for session update block
+2026-12-25 15:06:54.749 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.750 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.750 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C7:1][0x1307f0060] Asyncing for session update block
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C7:1][0x1307f0060] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(60ms) flight_time(31ms) rtt(31ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.network:connection] nw_flow_connected [C7 IPv4#28471549:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Connection 6: connected successfully
+2026-12-25 15:06:54.750 E  Kept[19437:e47a] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C6] Connection has no local endpoint
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Connection 6: TLS handshake complete
+2026-12-25 15:06:54.750 E  Kept[19437:e47a] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C6] Connection has no local endpoint
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Connection 6: ready C(N) E(N)
+2026-12-25 15:06:54.750 Df Kept[19437:e47a] [com.apple.network:connection] [C6] event: client:connection_reused @0.136s
+2026-12-25 15:06:54.751 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> now using Connection 6
+2026-12-25 15:06:54.751 Df Kept[19437:e47a] [com.apple.cfnetwork:h3stream] 0x133930c58 ID=0 Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> sent request, body N 0
+2026-12-25 15:06:54.751 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C7:1][0x1307f0060] Returning from session update block
+2026-12-25 15:06:54.751 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C7:1][0x1307f0060] Returning from session update block
+2026-12-25 15:06:54.768 Df Kept[19437:e47b] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.kept((null))>:19437])>{vt hash: 71395982}[uuid:C61C90F6-ECBC-4881-809C-7E02862C82BC]{definition:com.apple.WebKit.WebContent[extension][client]}:19449]
+2026-12-25 15:06:54.771 Df Kept[19437:e47a] [com.apple.network:quic] quic_stream_create_inbound [C6.1.1.1:2] [-e1b944da5c71bae9] creating inbound stream 7 (out of order)
+2026-12-25 15:06:54.771 Df Kept[19437:e47a] [com.apple.network:quic] quic_stream_create_inbound [C6.1.1.1:2] [-e1b944da5c71bae9] creating inbound stream 11
+2026-12-25 15:06:54.773 Df Kept[19437:e47a] [com.apple.cfnetwork:h3stream] 0x133930c58 ID=0 Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> received response, status 200 content K
+2026-12-25 15:06:54.773 A  Kept[19437:e47a] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 15:06:54.773 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c6d00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 15:06:54.780 Df Kept[19437:e47b] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: C61C90F6-ECBC-4881-809C-7E02862C82BC]) pid: 19449.
+2026-12-25 15:06:54.781 Df Kept[19437:e47b] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 15:06:54.782 Df Kept[19437:e46c] [com.apple.xpc:connection] [0x1307c6a80] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 15:06:54.784 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c6d00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:06:54.784 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> response ended
+2026-12-25 15:06:54.784 Df Kept[19437:e47a] [com.apple.network:connection] [C6] event: client:connection_idle @0.170s
+2026-12-25 15:06:54.785 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> done using Connection 6
+2026-12-25 15:06:54.785 Df Kept[19437:e47a] [com.apple.CFNetwork:Summary] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> summary for task success {transaction_duration_ms=188, response_status=200, connection=6, protocol="h3", domain_lookup_duration_ms=20, connect_duration_ms=100, secure_connection_duration_ms=90, private_relay=false, request_start_ms=154, request_duration_ms=0, response_start_ms=176, response_duration_ms=12, request_bytes=1483, request_throughput_kbps=42842, response_bytes=367, response_throughput_kbps=241, cache_hit=false}
+2026-12-25 15:06:54.785 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <162DAB98-20E4-4789-9208-98F9A2B75C1E>.<1> finished successfully
+2026-12-25 15:06:54.785 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 15:06:54.786 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x13387be80>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 610 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x1307c8420>
+2026-12-25 15:06:54.786 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x1306d2580> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x13387be80>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 610 (elapsed = 0))
+2026-12-25 15:06:54.789 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 15:06:54.789 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 15:06:54.794 Df Kept[19437:e4b5] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 15:06:54.801 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 15:06:54.828 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2 Hostname#aff5b4e3:443 initial path ((null))] event: path:start @0.110s
+2026-12-25 15:06:54.829 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2 Hostname#aff5b4e3:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.111s, uuid: 438D0EC1-595C-41AA-AD0E-50F19693895D
+2026-12-25 15:06:54.830 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2 Hostname#aff5b4e3:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.112s
+2026-12-25 15:06:54.830 Df Kept[19437:e489] [com.apple.network:connection] nw_endpoint_resolver_update [C8.1.2 Hostname#aff5b4e3:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#e4b881d5:443
+2026-12-25 15:06:54.830 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2 Hostname#aff5b4e3:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.113s
+2026-12-25 15:06:54.830 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2.1 IPv4#e4b881d5:443 initial path ((null))] event: path:start @0.113s
+2026-12-25 15:06:54.830 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2.1 IPv4#e4b881d5:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.113s, uuid: 3117328F-707E-4A3F-B1F5-A5E4E7C6283A
+2026-12-25 15:06:54.831 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.2.1 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.113s
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C9:1][0x1307f1460] Performing external trust evaluation
+2026-12-25 15:06:54.858 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.858 A  Kept[19437:e489] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.858 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C9:1][0x1307f1460] Asyncing for external verify block
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Connection 8: asked to evaluate TLS Trust
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> auth completion disp=1 cred=0x0
+2026-12-25 15:06:54.858 Df Kept[19437:e489] [com.apple.securityd:trust] (Trust 0x1338ed800) No pending evals, starting
+2026-12-25 15:06:54.858 A  Kept[19437:e489] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 15:06:54.859 Df Kept[19437:e489] [com.apple.xpc:connection] [0x1307c5e00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 15:06:54.860 Df Kept[19437:e489] [com.apple.securityd:trust] (Trust 0x1338ed800) Completed async eval kickoff
+2026-12-25 15:06:54.863 Df Kept[19437:e4b5] [com.apple.securityd:trust] (Trust 0x1338ed800) trustd returned 4
+2026-12-25 15:06:54.863 Df Kept[19437:e4b5] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 15:06:54.863 Df Kept[19437:e4b5] [com.apple.securityd:trust] (Trust 0x1338ed680) No pending evals, starting
+2026-12-25 15:06:54.863 A  Kept[19437:e4b5] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 15:06:54.863 Df Kept[19437:e4b5] [com.apple.xpc:connection] [0x1307c52c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 15:06:54.863 Df Kept[19437:e4b5] [com.apple.securityd:trust] (Trust 0x1338ed680) Completed async eval kickoff
+2026-12-25 15:06:54.863 Df Kept[19437:e4b5] [com.apple.xpc:connection] [0x1307c5e00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.securityd:trust] (Trust 0x1338ed680) trustd returned 4
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Connection 8: TLS Trust result 0
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C9:1][0x1307f1460] Returning from external verify block with result: true
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C9:1][0x1307f1460] Certificate verification result: OK
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS 1.3 client done
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS client finish_client_handshake
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1307f1460] Client handshake state: TLS client done
+2026-12-25 15:06:54.865 Df Kept[19437:e489] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C9:1][0x1307f1460] Client handshake done
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.865 A  Kept[19437:e489] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C9:1][0x1307f1460] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(144ms) flight_time(79ms) rtt(68ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] nw_flow_connected [C9 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C9 IPv4#e4b881d5:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.144s
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C9] reporting state ready
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.xpc:connection] [0x1307c52c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:quic] quic_pmtud_restart [C8.1.1.1:2] [-fa1c5c385ee66f52] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:quic] quic_crypto_tls_ready_inner [C8.1.1.1:2] [-fa1c5c385ee66f52] QUIC connection established in 145.61 ms, RTT 63.777 ms
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] nw_flow_connected [C8.1.1.1 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.1.1 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.148s
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] nw_flow_connected [C8.1.1.1 IPv4#e4b881d5:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-291850542)
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.1.1 IPv4#e4b881d5:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.148s
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.1 Hostname#aff5b4e3:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.148s
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8.1 Hostname#aff5b4e3:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.148s
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] nw_flow_connected [C8 IPv4#e4b881d5:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8 IPv4#e4b881d5:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.149s
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C8] reporting state ready
+2026-12-25 15:06:54.866 E  Kept[19437:e489] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x130425800:socket
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:quic] quic_migration_path_event_block_invoke [C8.1.1.1:2] [-fa1c5c385ee66f52] path 98b12ee76e805f27 over en0 received event established
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:quic] quic_migration_evaluate_primary [C8.1.1.1:2] [-fa1c5c385ee66f52] promoted path 0x130467640 over en0 to primary
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:] nw_protocol_instance_report_ready [C8.1.1.1:2] Calling notify with interface en0 for flow_registration 8ADDCDF3-6CFD-4564-ABA5-8FA78AA1F9BE
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.1.1 IPv4#e4b881d5:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.149s, uuid: 3ABBEB1C-9AB7-44D9-8723-7B2050A589E1
+2026-12-25 15:06:54.866 Df Kept[19437:e489] [com.apple.network:connection] [C8.1.1 Hostname#aff5b4e3:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.149s, uuid: 9FF98102-B5F2-4F43-BF7A-C2DA5C027B2F
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:connection] [C8.1 Hostname#aff5b4e3:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.149s, uuid: BDA6C65A-1A6C-4BA7-AA81-ADB42E258784
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:connection] [C8 IPv4#e4b881d5:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.149s, uuid: BDA6C65A-1A6C-4BA7-AA81-ADB42E258784
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:quic] quic_stream_create_inbound [C8.1.1.1:2] [-fa1c5c385ee66f52] creating inbound stream 3
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:quic] quic_migration_evaluate [C8.1.1.1:2] [-fa1c5c385ee66f52] evaluating path migration
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C8.1.1.1:2] [-fa1c5c385ee66f52] path 98b12ee76e805f27 state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:quic] quic_migration_evaluate [C8.1.1.1:2] [-fa1c5c385ee66f52] current path is usable, no strong fallback or we are probing
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Connection 8: connected successfully
+2026-12-25 15:06:54.867 E  Kept[19437:e489] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C8] Connection has no local endpoint
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Connection 8: TLS handshake complete
+2026-12-25 15:06:54.867 E  Kept[19437:e489] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C8] Connection has no local endpoint
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Connection 8: ready C(N) E(N)
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.network:connection] [C8] event: client:connection_reused @0.149s
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> now using Connection 8
+2026-12-25 15:06:54.867 Df Kept[19437:e489] [com.apple.cfnetwork:h3stream] 0x133933118 ID=0 Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> sent request, body N 0
+2026-12-25 15:06:54.878 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f48a0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.880 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:54.882 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19446] 0x10860c008 - [webPageID=52] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:54.882 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f48a0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:54.929 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.929 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.929 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.929 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C9:1][0x1307f1460] Asyncing for session update block
+2026-12-25 15:06:54.930 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.930 A  Kept[19437:e47a] (Security) SecKeyCopyAttributes
+2026-12-25 15:06:54.931 A  Kept[19437:e47a] (Security) SecKeyCopyPublicBytes
+2026-12-25 15:06:54.931 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C9:1][0x1307f1460] Asyncing for session update block
+2026-12-25 15:06:54.931 Df Kept[19437:e47a] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C9:1][0x1307f1460] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(144ms) flight_time(79ms) rtt(68ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 15:06:54.931 Df Kept[19437:e47a] [com.apple.network:connection] nw_flow_connected [C9 IPv4#e4b881d5:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 15:06:54.933 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C9:1][0x1307f1460] Returning from session update block
+2026-12-25 15:06:54.933 Df Kept[19437:e47a] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C9:1][0x1307f1460] Returning from session update block
+2026-12-25 15:06:54.954 Df Kept[19437:e47a] [com.apple.network:quic] quic_stream_create_inbound [C8.1.1.1:2] [-fa1c5c385ee66f52] creating inbound stream 7 (out of order)
+2026-12-25 15:06:54.954 Df Kept[19437:e47a] [com.apple.network:quic] quic_stream_create_inbound [C8.1.1.1:2] [-fa1c5c385ee66f52] creating inbound stream 11
+2026-12-25 15:06:54.954 Df Kept[19437:e47a] [com.apple.cfnetwork:h3stream] 0x133933118 ID=0 Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> received response, status 200 content K
+2026-12-25 15:06:54.954 A  Kept[19437:e47a] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 15:06:54.955 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c6d00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 15:06:54.957 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c6d00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:06:54.957 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> response ended
+2026-12-25 15:06:54.957 Df Kept[19437:e47a] [com.apple.network:connection] [C8] event: client:connection_idle @0.240s
+2026-12-25 15:06:54.958 Df Kept[19437:e47a] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> done using Connection 8
+2026-12-25 15:06:54.958 Df Kept[19437:e489] [com.apple.CFNetwork:Summary] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> summary for task success {transaction_duration_ms=280, response_status=200, connection=8, protocol="h3", domain_lookup_duration_ms=1, connect_duration_ms=146, secure_connection_duration_ms=145, private_relay=false, request_start_ms=189, request_duration_ms=0, response_start_ms=276, response_duration_ms=3, request_bytes=1364, request_throughput_kbps=85949, response_bytes=325, response_throughput_kbps=740, cache_hit=false}
+2026-12-25 15:06:54.958 Df Kept[19437:e489] [com.apple.CFNetwork:Default] Task <4111EF8A-3CDC-41CC-A325-991BCCC7F0B7>.<2> finished successfully
+2026-12-25 15:06:54.958 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 3
+2026-12-25 15:06:54.958 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Ending task with identifier 3 and description: <_UIBackgroundTaskInfo: 0x13044fec0>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 610 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x1338c69d0>
+2026-12-25 15:06:54.958 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x1306d2580> (used by background task with identifier 3: <_UIBackgroundTaskInfo: 0x13044fec0>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 610 (elapsed = 0))
+2026-12-25 15:06:54.958 Df Kept[19437:e46c] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x1306d2580> for task identifier: 3
+2026-12-25 15:06:54.998 Df Kept[19437:e46c] (WebKit) WebContent[19449] Installed launch log hook
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x10e0d9200 - [PID=19449] WebProcessProxy::didFinishLaunching:
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::didConnectToProcess
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=1, backgroundActivities=2)
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-25 15:06:54.999 Df Kept[19437:e489] [com.apple.WebKit:ProcessSuspension] 0x10e168480 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Foreground Assertion' for process with PID=19449
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x10e148190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x10e0d9200) state = 1 has connection = 1 XPC endpoint message = 0x10323c800
+2026-12-25 15:06:54.999 Df Kept[19437:e46c] [com.apple.xpc:connection] WebContent[19449] [0x105a9d9f0] invalidated after the last release of the connection object
+2026-12-25 15:06:55.000 Df Kept[19437:e489] [com.apple.WebKit:ProcessSuspension] 0x10e168480 - ProcessAssertion() Successfully granted capability
+2026-12-25 15:06:55.001 Df Kept[19437:e46c] [com.apple.xpc:connection] WebContent[19449] [0x105aa1b20] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 15:06:55.002 Df Kept[19437:e46c] [com.apple.WebKit:Loading] WebContent[19449] Received Launch Services database
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f43c0 - [PID=19449, throttler=0x10e0d9290] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=2)
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::didChangeThrottleState: type=1
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+2026-12-25 15:06:55.005 Df Kept[19437:e47a] [com.apple.WebKit:ProcessSuspension] 0x10e168540 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=19449
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e148190 - NetworkProcessProxy::getNetworkProcessConnection: Taking a background assertion because web process pid 19449 (core identifier 7) is requesting a connection
+2026-12-25 15:06:55.005 Df Kept[19437:e46c] [com.apple.WebKit:Process] WebContent[19449] getNetworkProcessConnection: Request connection for core identifier 7
+2026-12-25 15:06:55.006 Df Kept[19437:e47a] [com.apple.WebKit:ProcessSuspension] 0x10e168540 - ProcessAssertion() Successfully granted capability
+2026-12-25 15:06:55.019 Df Kept[19437:e46c] [com.apple.WebKit:Process] WebContent[19449] 0x111060100 - [sessionID=1] WebProcess::initializeLogForwarding: Debug logging enabled: 0
+2026-12-25 15:06:55.019 Df Kept[19437:e46c] [com.apple.WebKit:Process] WebContent[19449] WebProcess::platformInitializeWebProcess
+2026-12-25 15:06:55.020 Df Kept[19437:e46c] [com.apple.xpc:connection] WebContent[19449] [0x105aa3f20] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-25 15:06:55.020 Df Kept[19437:e46c] [com.apple.xpc:connection] WebContent[19449] [0x105aa3f20] Connection returned listener port: 0x3c13
+2026-12-25 15:06:55.020 Df Kept[19437:e46c] [com.apple.xpc:connection] WebContent[19449] [0x105aa40e0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 15:06:55.020 Df Kept[19437:e46c] [com.apple.xpc:connection] WebContent[19449] [0x1130e8000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x105aa3f20.peer[19449].0x1130e8000
+2026-12-25 15:06:55.025 Df Kept[19437:e46c] [com.apple.Accessibility:AXSupportCommon] WebContent[19449] Application accessibility enabled: 0, (
+	0   libAccessibility.dylib              0x0000000192a7d6d4 _AXSApplicationAccessibilitySetEnabled + 80
+	1   WebKit                              0x000000018e85517c _ZN6WebKit10WebProcess28platformInitializeWebProcessERNS_28WebProcessCreationParametersE + 2196
+	2   WebKit                              0x000000018ea4ba0c _ZN6WebKit10WebProcess20initializeWebProcessEONS_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEE + 188
+	3   WebKit                              0x000000018e399bdc _ZN3IPC18handleMessageAsyncIN8Messages10WebProcess20InitializeWebProcessENS_10ConnectionEN6WebKit10WebProcessES6_FvONS5_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEEEEEvRT0_RNS_7DecoderEPT1_MT2_T3_ + 228
+	4   WebKit                              0x000000018ee1a098 _ZN3IPC10Connection15dispatchMessageEN3WTF9UniqueRefINS_7DecoderEEE + 620
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-25 15:06:55.025 Df Kept[19437:e46c] [com.apple.Accessibility:AXSupportCommon] WebContent[19449] Stored App AX setting: 0
+2026-12-25 15:06:55.027 Df Kept[19437:e46c] [com.apple.Accessibility:AXSupportCommon] WebContent[19449] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-25 15:06:55.027 Df Kept[19437:e4b5] [com.apple.xpc:connection] [0x1307c6a80] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:06:55.062 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(1, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(1178)::hideContentUntilPendingUpdate
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:RemoteLayerBuffers] WebContent[19449]: [renderingBackend=10] Created rendering backend for pageProxyID=1175, webPageID=1176
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449]: [sessionID=1] WebProcess::prepareToSuspend: isSuspensionImminent=0, remainingRunTime=0.000347s
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449]: [sessionID=1] WebProcess::freezeAllLayerTrees: WebProcess is freezing all layer trees
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449]: [webPageID=1176] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=4, new=4, old=0)
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449]: [sessionID=1] WebProcess::destroyRenderingResources: took 0.02ms
+2026-12-25 15:06:55.063 E  Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449] 0x111060100 - [sessionID=1] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449]: [sessionID=1] WebProcess::markAllLayersVolatile:
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:Layers] WebContent[19449]: [webPageID=1176] WebPage::markLayersVolatile
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:Layers] WebContent[19449] 0x1131b4008 - [webPageID=1176] WebPage::markLayersVolatile: Succeeded in marking layers as volatile
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449] 0x111060100 - [sessionID=1] WebProcess::markAllLayersVolatile: Successfuly marked layers as volatile for webPageID=1176
+2026-12-25 15:06:55.063 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449]: [sessionID=1] WebProcess::prepareToSuspend: Process is ready to suspend
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::clearAssertion:
+2026-12-25 15:06:55.063 Df Kept[19437:e4b5] [com.apple.WebKit:ProcessSuspension] 0x10e168600 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=19449
+2026-12-25 15:06:55.063 Df Kept[19437:e46c] [com.apple.WebKit:Process] 0x10e0d9200 - [PID=19449] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-25 15:06:55.064 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::didChangeThrottleState: type=0
+2026-12-25 15:06:55.064 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9200 - [PID=19449] WebProcessProxy::didChangeThrottleState(Suspended) Release all assertions for network process
+2026-12-25 15:06:55.064 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449] 0x111060100 - [sessionID=1] WebProcess::releaseMemory: BEGIN
+2026-12-25 15:06:55.064 Df Kept[19437:e4b5] [com.apple.WebKit:ProcessSuspension] 0x10e168600 - ProcessAssertion() Successfully granted capability
+2026-12-25 15:06:55.072 Df Kept[19437:e4a4] [com.apple.WebKit:MemoryPressure] WebContent[19449] Memory pressure relief: Total: res = 12894208/11763712/-1130496, res+swap = 14604736/13474240/-1130496
+2026-12-25 15:06:55.072 Df Kept[19437:e4a4] [com.apple.WebKit:ProcessSuspension] WebContent[19449] 0x111060100 - [sessionID=1] WebProcess::releaseMemory: END
+2026-12-25 15:06:55.072 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0d9290 - [PID=19449] ProcessThrottler::clearAssertion: Releasing near-suspended assertion
+2026-12-25 15:06:55.072 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e168600 - ~ProcessAssertion: Releasing process assertion 'WebProcess NearSuspended Assertion' for process with PID=19449
+2026-12-25 15:06:55.072 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Suspended assertion for process with PID=0 was invalidated
+2026-12-25 15:06:55.276 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=100] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 15:06:55.277 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=100] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 15:06:55.543 Df Kept[19437:e4a4] [com.apple.Accessibility:AXCommon] WebContent[19449] Read Per-App on Init: Smart invert = (null)
+2026-12-25 15:06:55.692 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=100] WebResourceLoader::didFinishResourceLoad: (length=1909838)
+2026-12-25 15:06:55.692 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=100 SubResourceLoader::didFinishLoading
+2026-12-25 15:06:55.795 Df Kept[19437:e46c] [com.apple.WebKit:Loading] 0x10338dc18 - [pageProxyID=36, webPageID=37, PID=19445] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.067 firstMeaningfulPaint=0.354 domContentLoaded=0.069 loadEvent=0.070 subresourcesFinished=1.787
+2026-12-25 15:06:55.822 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19445] 0x106ddc008 - [webPageID=37] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:55.860 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f44e0 - [PID=19445, throttler=0x10e0d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:55.883 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [pageID=52, frameID=4294967299, resourceID=120] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:06:55.883 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19446]: [pageID=52, frameID=4294967299, resourceID=120 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:06:55.883 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [webPageID=52, frameID=4294967299, resourceID=120] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 15:06:55.883 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [webPageID=52, frameID=4294967299, resourceID=120] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 15:06:55.883 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [webPageID=52, frameID=4294967299, resourceID=120] WebResourceLoader::WebResourceLoader
+2026-12-25 15:06:55.890 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4120 - [PID=19445, throttler=0x10e0d8710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:55.890 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19445] 0x106ddc008 - [webPageID=37] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=104] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=104 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=104] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=104] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=1, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=104] WebResourceLoader::WebResourceLoader
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Process] WebContent[19445] 0x106ddc008 - [webPageID=37] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [webPageID=52, frameID=4294967299, resourceID=120] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [webPageID=52, frameID=4294967299, resourceID=120] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 15:06:55.909 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19446]: [webPageID=52, frameID=4294967299, resourceID=120] WebResourceLoader::didFinishResourceLoad: (length=42)
+2026-12-25 15:06:55.910 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19446]: [pageID=52, frameID=4294967299, resourceID=120 SubResourceLoader::didFinishLoading
+2026-12-25 15:06:55.910 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4120 - [PID=19445, throttler=0x10e0d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 15:06:55.933 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=104] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 15:06:55.933 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19445]: [webPageID=37, frameID=4294967298, resourceID=104] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 15:06:55.933 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19445]: [pageID=37, frameID=4294967298, resourceID=104 SubResourceLoader::didFinishLoading
+2026-12-25 15:06:56.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e168480 - ~ProcessAssertion: Releasing process assertion 'WebProcess Foreground Assertion' for process with PID=19449
+2026-12-25 15:06:56.005 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Foreground assertion for process with PID=0 was invalidated
+2026-12-25 15:06:56.064 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e168540 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=19449
+2026-12-25 15:06:56.064 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+2026-12-25 15:06:56.288 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0bc1c0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 15:06:56.288 Df Kept[19437:e46c] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 19440
+2026-12-25 15:06:56.288 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4240 - [PID=19440, throttler=0x10e0d8150] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 15:06:56.400 Df Kept[19437:e4a4] [com.apple.CoreAnalytics:client] WebContent[19445] No XPC connection in Simulator
+2026-12-25 15:06:56.979 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0bc310 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 15:06:56.979 Df Kept[19437:e46c] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 19445
+2026-12-25 15:06:56.979 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f4420 - [PID=19445, throttler=0x10e0d8710] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 15:06:57.593 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0bc460 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 15:06:57.593 Df Kept[19437:e46c] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 19446
+2026-12-25 15:06:57.593 Df Kept[19437:e46c] [com.apple.WebKit:ProcessSuspension] 0x10e0f41b0 - [PID=19446, throttler=0x10e0d8cd0] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 15:07:01.921 Df Kept[19437:e488] [com.apple.xpc:connection] [0x1307c5e00] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:01.922 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:01.922 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:01.922 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:02.257 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:02.257 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:02.257 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:02.257 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:02.259 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:02.259 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:02.259 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c5e00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:02.259 Df Kept[19437:e47a] [com.apple.xpc:connection] [0x1307c5e00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:03.286 Df Kept[19437:e4a4] [com.apple.WebKit:PerformanceLogging] WebContent[19440]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 23026304 bytes of memory after the page load.
+2026-12-25 15:07:03.978 Df Kept[19437:e4a4] [com.apple.WebKit:PerformanceLogging] WebContent[19445]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 66165504 bytes of memory after the page load.
+2026-12-25 15:07:04.592 Df Kept[19437:e4a4] [com.apple.WebKit:PerformanceLogging] WebContent[19446]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 42261184 bytes of memory after the page load.
+2026-12-25 15:07:08.286 Df Kept[19437:e4a4] [com.apple.WebKit:PerformanceLogging] WebContent[19440]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.2% CPU after the page load.
+2026-12-25 15:07:08.979 Df Kept[19437:e4a4] [com.apple.WebKit:PerformanceLogging] WebContent[19445]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.0% CPU after the page load.
+2026-12-25 15:07:09.593 Df Kept[19437:e4a4] [com.apple.WebKit:PerformanceLogging] WebContent[19446]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.0% CPU after the page load.
+2026-12-25 15:07:12.692 Df Kept[19437:e488] [com.apple.xpc:connection] [0x103222e40] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:12.692 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:12.692 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:12.693 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:12.789 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:12.789 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:12.789 Df Kept[19437:e489] [com.apple.xpc:connection] [0x103222e40] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:12.789 Df Kept[19437:e489] [com.apple.xpc:connection] [0x103222e40] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:23.104 Df Kept[19437:eafe] [com.apple.xpc:connection] [0x1307c5e00] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:23.108 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:24.143 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:24.143 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:24.144 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:24.144 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:25.201 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:25.201 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:35.039 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:35.039 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:35.039 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:35.039 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:35.040 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:35.040 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:35.040 Df Kept[19437:fe8b] [com.apple.xpc:connection] [0x1307c5e00] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:35.040 Df Kept[19437:fe8b] [com.apple.xpc:connection] [0x1307c5e00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:44.119 Df Kept[19437:e489] [com.apple.xpc:connection] [0x103222e40] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:44.119 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:44.120 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:44.120 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 15:07:44.652 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=237] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:07:44.653 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=237 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:07:44.653 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] 0x10d0680e0 - [resourceLoader=0x10e004800, frameLoader=0x10d1f0100, frame=0x10d0575a0, webPageID=9, frameID=4294967297, resourceID=237] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 15:07:44.653 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=237] WebURLSchemeTaskProxy::startLoading
+2026-12-25 15:07:44.712 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=237] WebURLSchemeTaskProxy::didComplete
+2026-12-25 15:07:44.712 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=237 SubResourceLoader::didFinishLoading
+2026-12-25 15:07:47.260 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=316] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:07:47.261 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=316 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:07:47.261 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] 0x10d0680e0 - [resourceLoader=0x10e008000, frameLoader=0x10d1f0100, frame=0x10d0575a0, webPageID=9, frameID=4294967297, resourceID=316] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 15:07:47.261 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=316] WebURLSchemeTaskProxy::startLoading
+2026-12-25 15:07:47.288 Df Kept[19437:10546] [com.apple.UserNotifications:Connections] [com.anuragstpl.kept] Removing 1 pending notification requests with identifiers (
+    "3E45-EDE8"
+)
+2026-12-25 15:07:47.293 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=316] WebURLSchemeTaskProxy::didComplete
+2026-12-25 15:07:47.293 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=316 SubResourceLoader::didFinishLoading
+2026-12-25 15:07:47.294 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=318] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:07:47.294 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=318 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:07:47.294 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] 0x10d0680e0 - [resourceLoader=0x10e00d000, frameLoader=0x10d1f0100, frame=0x10d0575a0, webPageID=9, frameID=4294967297, resourceID=318] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 15:07:47.294 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=318] WebURLSchemeTaskProxy::startLoading
+2026-12-25 15:07:47.296 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=318] WebURLSchemeTaskProxy::didComplete
+2026-12-25 15:07:47.296 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=318 SubResourceLoader::didFinishLoading
+2026-12-25 15:07:47.296 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=319] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 15:07:47.297 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=319 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 15:07:47.297 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] 0x10d0680e0 - [resourceLoader=0x10e00f000, frameLoader=0x10d1f0100, frame=0x10d0575a0, webPageID=9, frameID=4294967297, resourceID=319] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-25 15:07:47.297 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=319] WebURLSchemeTaskProxy::startLoading
+2026-12-25 15:07:47.297 Df Kept[19437:e489] [com.apple.UserNotifications:Connections] [com.anuragstpl.kept] Removing 1 pending notification requests with identifiers (
+    "3E45-EDE8"
+)
+2026-12-25 15:07:47.299 Df Kept[19437:e4a4] [com.apple.WebKit:Network] WebContent[19440] [schemeHandler=1, webPageID=9, frameID=4294967297, taskID=319] WebURLSchemeTaskProxy::didComplete
+2026-12-25 15:07:47.299 Df Kept[19437:e4a4] [com.apple.WebKit:ResourceLoading] WebContent[19440]: [pageID=9, frameID=4294967297, resourceID=319 SubResourceLoader::didFinishLoading
+2026-12-25 15:07:49.276 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:49.276 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19446] [0x1086a0780] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:49.276 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:49.276 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19440] [0x104a8c280] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:49.277 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:49.277 Df Kept[19437:e4a4] [com.apple.xpc:connection] WebContent[19445] [0x106e48140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 15:07:49.277 Df Kept[19437:e489] [com.apple.xpc:connection] [0x103222e40] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 15:07:49.277 Df Kept[19437:e489] [com.apple.xpc:connection] [0x103222e40] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
