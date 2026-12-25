@@ -1158,3 +1158,13 @@ textarea.note:focus,
     animation: none;
   }
 }
+
+/* On short screens the day editor scrolls: Save and Cancel stay in view at the bottom. */
+.sheet .sheet-actions {
+  position: sticky;
+  bottom: calc(-20px - var(--bottom) - var(--banner));
+  z-index: 1;
+  background: var(--bg);
+  margin: 18px -20px calc(-20px - var(--bottom) - var(--banner));
+  padding: 12px 20px calc(20px + var(--bottom) + var(--banner));
+}
